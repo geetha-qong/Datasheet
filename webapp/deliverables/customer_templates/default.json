@@ -1,0 +1,676 @@
+{
+  "slug": "default",
+  "customer_name": "Qong Default",
+  "deliverables": {
+    "valve_list": {
+      "sheet_name": "Valve List",
+      "columns": [
+        {
+          "field": "pid_number",
+          "header": "P&ID No",
+          "order": 1
+        },
+        {
+          "field": "fields.dynamic_code",
+          "header": "Dynamic Code",
+          "order": 2
+        },
+        {
+          "field": "fields.category",
+          "header": "Category",
+          "order": 3
+        },
+        {
+          "field": "fields.size",
+          "header": "Size",
+          "order": 4
+        },
+        {
+          "field": "fields.area_code",
+          "header": "Area Code",
+          "order": 5
+        },
+        {
+          "field": "fields.serial_no",
+          "header": "Serial No",
+          "order": 6
+        },
+        {
+          "field": "fields.series_code",
+          "header": "Series Code",
+          "order": 7
+        },
+        {
+          "field": "fields.fluid_code",
+          "header": "Fluid Code",
+          "order": 8
+        },
+        {
+          "field": "fields.piping_class",
+          "header": "Piping Class",
+          "order": 9
+        },
+        {
+          "field": "fields.qty",
+          "header": "Qty",
+          "order": 10
+        },
+        {
+          "field": "fields.motor_actuator",
+          "header": "Motor Actuator",
+          "order": 11
+        },
+        {
+          "field": "fields.pneumatic_actuator",
+          "header": "Pneumatic Actuator ",
+          "order": 12
+        },
+        {
+          "field": "fields.solenoid",
+          "header": "Solenoid",
+          "order": 13
+        },
+        {
+          "field": "fields.line",
+          "header": "line",
+          "order": 14
+        }
+      ]
+    },
+    "instrument_index": {
+      "sheet_name": "Instrument Index",
+      "columns": [
+        {
+          "field": "fields.rev_no",
+          "header": "Rev. No",
+          "order": 1
+        },
+        {
+          "field": "tag",
+          "header": "Tag No.",
+          "order": 2
+        },
+        {
+          "field": "fields.unit_number",
+          "header": "Unit Number",
+          "order": 3
+        },
+        {
+          "field": "fields.loop_name",
+          "header": "Loop. No",
+          "order": 4
+        },
+        {
+          "field": "fields.tag_type_code",
+          "header": "Instrument Type",
+          "order": 5
+        },
+        {
+          "field": "fields.service_description",
+          "header": "Service Description",
+          "order": 6
+        },
+        {
+          "field": "pid_number",
+          "header": "P&ID No.",
+          "order": 7
+        },
+        {
+          "field": "fields.line_no",
+          "header": "Line No.",
+          "order": 8
+        },
+        {
+          "field": "fields.equipment_no",
+          "header": "Equipment No.",
+          "order": 9
+        },
+        {
+          "field": "fields.location",
+          "header": "Location",
+          "order": 10
+        },
+        {
+          "field": "fields.system",
+          "header": "System",
+          "order": 11
+        },
+        {
+          "field": "fields.technical_room",
+          "header": "Sub System",
+          "order": 12
+        },
+        {
+          "field": "fields.io_type",
+          "header": "IO Type",
+          "order": 13
+        },
+        {
+          "field": "fields.io_output",
+          "header": "IO Output",
+          "order": 14
+        },
+        {
+          "field": "fields.external_power_supply",
+          "header": "External Power Supply",
+          "order": 15
+        },
+        {
+          "field": "fields.alarm_high_high",
+          "header": "High High Alarm Limit",
+          "order": 16
+        },
+        {
+          "field": "fields.alarm_high",
+          "header": "High Alarm Limit",
+          "order": 17
+        },
+        {
+          "field": "fields.alarm_low",
+          "header": "Low Alarm Limit",
+          "order": 18
+        },
+        {
+          "field": "fields.alarm_low_low",
+          "header": "Low Low Alarm Limit",
+          "order": 19
+        },
+        {
+          "field": "fields.junction_box_panel",
+          "header": "Junction Box / Panel",
+          "order": 20
+        },
+        {
+          "field": "fields.multi_cable_type",
+          "header": "Multi-Cable Type",
+          "order": 21
+        },
+        {
+          "field": "fields.pair_no",
+          "header": "Pair No.",
+          "order": 22
+        },
+        {
+          "field": "vendor_match.vendor_name",
+          "header": "Manufacturer",
+          "order": 23
+        },
+        {
+          "field": "vendor_match.product_name",
+          "header": "Model No",
+          "order": 24
+        },
+        {
+          "field": "fields.datasheet_ref",
+          "header": "Inst. Datasheet",
+          "order": 25
+        },
+        {
+          "field": "fields.piping_class",
+          "header": "Piping Class",
+          "order": 26
+        },
+        {
+          "field": "fields.calb_range_min",
+          "header": "CALB Range Min",
+          "order": 27
+        },
+        {
+          "field": "fields.calb_range_max",
+          "header": "CALB Range Max",
+          "order": 28
+        },
+        {
+          "field": "fields.calb_range_unit",
+          "header": "CALB Range Unit",
+          "order": 29
+        },
+        {
+          "field": "fields.measuring_range_min",
+          "header": "Measuring Range Min",
+          "order": 30
+        },
+        {
+          "field": "fields.measuring_range_max",
+          "header": "Measuring Range Max",
+          "order": 31
+        },
+        {
+          "field": "fields.measuring_range_unit",
+          "header": "Measuring Range Unit",
+          "order": 32
+        },
+        {
+          "field": "fields.certification",
+          "header": "Certification",
+          "order": 33
+        },
+        {
+          "field": "fields.explosion_proof",
+          "header": "Explosion Proof",
+          "order": 34
+        },
+        {
+          "field": "fields.remark",
+          "header": "Remark",
+          "order": 35
+        },
+        {
+          "field": "sub_class",
+          "header": "Process Function",
+          "order": -1
+        }
+      ]
+    },
+    "equipment_list": {
+      "sheet_name": "Equipment List",
+      "columns": [
+        {
+          "field": "fields.unit_number",
+          "header": "Unit Number",
+          "order": 1
+        },
+        {
+          "field": "tag",
+          "header": "Equipment Tag",
+          "order": 2
+        },
+        {
+          "field": "fields.equipment_type",
+          "header": "Equipment Type",
+          "order": 3
+        },
+        {
+          "field": "fields.service_description",
+          "header": "Service Description",
+          "order": 4
+        },
+        {
+          "field": "fields.quantity",
+          "header": "Quantity",
+          "order": 5
+        },
+        {
+          "field": "fields.equip_spec_type",
+          "header": "Type",
+          "order": 6
+        },
+        {
+          "field": "fields.rated_capacity",
+          "header": "Rated Capacity",
+          "order": 7
+        },
+        {
+          "field": "fields.differential_pressure",
+          "header": "Diff. Pressure",
+          "order": 8
+        },
+        {
+          "field": "fields.design_temp",
+          "header": "Design Temp.",
+          "order": 9
+        },
+        {
+          "field": "fields.motor_rating",
+          "header": "Motor Rating",
+          "order": 10
+        },
+        {
+          "field": "fields.material",
+          "header": "Material",
+          "order": 11
+        },
+        {
+          "field": "pid_number",
+          "header": "P&ID No.",
+          "order": 12
+        },
+        {
+          "field": "fields.location",
+          "header": "Location",
+          "order": 13
+        },
+        {
+          "field": "vendor_match.vendor_name",
+          "header": "Manufacturer",
+          "order": 14
+        },
+        {
+          "field": "vendor_match.product_name",
+          "header": "Model No",
+          "order": 15
+        },
+        {
+          "field": "fields.remark",
+          "header": "Remark",
+          "order": 16
+        }
+      ]
+    },
+    "line_list": {
+      "sheet_name": "Line List",
+      "columns": [
+        {
+          "field": "pid_number",
+          "header": "P&ID",
+          "order": 1
+        },
+        {
+          "field": "sheet_number",
+          "header": "Sheet",
+          "order": 2
+        },
+        {
+          "field": "fields.line",
+          "header": "Line No.",
+          "order": 3
+        },
+        {
+          "field": "fields.from_location",
+          "header": "From",
+          "order": 4
+        },
+        {
+          "field": "fields.to_location",
+          "header": "To",
+          "order": 5
+        },
+        {
+          "field": "fields.fluid_type",
+          "header": "Fluid",
+          "order": 6
+        },
+        {
+          "field": "fields.phase",
+          "header": "Phase",
+          "order": 7
+        },
+        {
+          "field": "fields.working_pressure",
+          "header": "Pressure (psig)",
+          "order": 8,
+          "group": "AT WORKING CONDITIONS"
+        },
+        {
+          "field": "fields.working_temp",
+          "header": "Temp. (°F)",
+          "order": 9,
+          "group": "AT WORKING CONDITIONS"
+        },
+        {
+          "field": "fields.working_density",
+          "header": "Density (lb/ft³)",
+          "order": 10,
+          "group": "AT WORKING CONDITIONS"
+        },
+        {
+          "field": "fields.working_viscosity",
+          "header": "Visc. (cP)",
+          "order": 11,
+          "group": "AT WORKING CONDITIONS"
+        },
+        {
+          "field": "fields.flow_rate",
+          "header": "Flow Rate",
+          "order": 12,
+          "group": "AT WORKING CONDITIONS"
+        },
+        {
+          "field": "fields.velocity",
+          "header": "Velocity (ft/s)",
+          "order": 13,
+          "group": "AT WORKING CONDITIONS"
+        },
+        {
+          "field": "fields.size",
+          "header": "Nominal Pipe Size (inch)",
+          "order": 14
+        },
+        {
+          "field": "fields.piping_class",
+          "header": "Piping Class",
+          "order": 15
+        },
+        {
+          "field": "fields.design_press",
+          "header": "Press. (psig)",
+          "order": 16,
+          "group": "DESIGN CONDITIONS"
+        },
+        {
+          "field": "fields.design_temp",
+          "header": "T.Max (°F)",
+          "order": 17,
+          "group": "DESIGN CONDITIONS"
+        },
+        {
+          "field": "fields.material",
+          "header": "Material",
+          "order": 18
+        },
+        {
+          "field": "fields.insulation_type",
+          "header": "Type",
+          "order": 19,
+          "group": "INSULATION"
+        },
+        {
+          "field": "fields.insulation_thickness",
+          "header": "Protection (inch)",
+          "order": 20,
+          "group": "INSULATION"
+        },
+        {
+          "field": "pid_number",
+          "header": "P&ID Number",
+          "order": 21
+        },
+        {
+          "field": "fields.service_description",
+          "header": "Remarks",
+          "order": 22
+        },
+        {
+          "field": "fields.rev",
+          "header": "Rev.",
+          "order": 23
+        }
+      ]
+    },
+    "io_list": {
+      "sheet_name": "IO List",
+      "columns": [
+        {
+          "field": "pid_number",
+          "header": "P&ID No.",
+          "order": 1
+        },
+        {
+          "field": "tag",
+          "header": "Tag No.",
+          "order": 2
+        },
+        {
+          "field": "fields.loop_name",
+          "header": "Loop No.",
+          "order": 3
+        },
+        {
+          "field": "fields.tag_type_code",
+          "header": "Instrument Type",
+          "order": 4
+        },
+        {
+          "field": "fields.service_description",
+          "header": "Service Description",
+          "order": 5
+        },
+        {
+          "field": "fields.line_no",
+          "header": "Line No.",
+          "order": 6
+        },
+        {
+          "field": "fields.equipment_no",
+          "header": "Equipment No.",
+          "order": 7
+        },
+        {
+          "field": "fields.location",
+          "header": "Location",
+          "order": 8
+        },
+        {
+          "field": "fields.io_type",
+          "header": "IO Type",
+          "order": 9
+        },
+        {
+          "field": "fields.io_output",
+          "header": "IO Output",
+          "order": 10
+        },
+        {
+          "field": "fields.signal_type",
+          "header": "Signal Type",
+          "order": 11
+        },
+        {
+          "field": "fields.external_power_supply",
+          "header": "External Power Supply",
+          "order": 12
+        },
+        {
+          "field": "fields.system",
+          "header": "System",
+          "order": 13
+        },
+        {
+          "field": "fields.sub_system",
+          "header": "Sub System",
+          "order": 14
+        },
+        {
+          "field": "fields.wet_dry",
+          "header": "Wet / Dry",
+          "order": 15
+        },
+        {
+          "field": "fields.state_0",
+          "header": "State 0",
+          "order": 16
+        },
+        {
+          "field": "fields.state_1",
+          "header": "State 1",
+          "order": 17
+        },
+        {
+          "field": "fields.multi_cable_type",
+          "header": "Multi-Cable Type",
+          "order": 18
+        },
+        {
+          "field": "fields.junction_box_panel",
+          "header": "Junction Box / Panel",
+          "order": 19
+        },
+        {
+          "field": "fields.junction_tb_1",
+          "header": "Junction TB-1",
+          "order": 20
+        },
+        {
+          "field": "fields.junction_tb_2",
+          "header": "Junction TB-2",
+          "order": 21
+        },
+        {
+          "field": "fields.marshalling_tb_strip",
+          "header": "Marshalling Cabinet TB Strip",
+          "order": 22
+        },
+        {
+          "field": "fields.marshalling_tb_1",
+          "header": "Marshalling Cabinet TB-1",
+          "order": 23
+        },
+        {
+          "field": "fields.marshalling_tb_2",
+          "header": "Marshalling Cabinet TB-2",
+          "order": 24
+        },
+        {
+          "field": "fields.alarm_high_high",
+          "header": "Alarm HH",
+          "order": 25
+        },
+        {
+          "field": "fields.alarm_high",
+          "header": "Alarm H",
+          "order": 26
+        },
+        {
+          "field": "fields.alarm_low",
+          "header": "Alarm L",
+          "order": 27
+        },
+        {
+          "field": "fields.alarm_low_low",
+          "header": "Alarm LL",
+          "order": 28
+        },
+        {
+          "field": "fields.explosion_proof",
+          "header": "Explosion Certificate",
+          "order": 29
+        },
+        {
+          "field": "fields.interlock",
+          "header": "Interlock",
+          "order": 30
+        },
+        {
+          "field": "fields.remark",
+          "header": "Remark",
+          "order": 31
+        }
+      ]
+    },
+    "datasheet": {
+      "sheet_name": "Datasheet",
+      "columns": [
+        {
+          "field": "tag",
+          "header": "Tag Number",
+          "order": 1
+        },
+        {
+          "field": "fields.service_description",
+          "header": "Service",
+          "order": 2
+        },
+        {
+          "field": "pid_number",
+          "header": "P&ID No.",
+          "order": 3
+        },
+        {
+          "field": "vendor_match.vendor_name",
+          "header": "Manufacturer",
+          "order": 4
+        },
+        {
+          "field": "vendor_match.product_name",
+          "header": "Model",
+          "order": 5
+        },
+        {
+          "field": "vendor_match.part_number",
+          "header": "Part No.",
+          "order": 6
+        }
+      ]
+    }
+  }
+}
